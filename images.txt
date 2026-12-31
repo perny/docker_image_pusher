@@ -37,3 +37,4 @@ sonarqube:8.9.2-community
 coollabsio/minio:RELEASE.2025-04-22T22-12-26Z
 # 支持指定架构
 #--platform=linux/arm64 xiaoyaliu/alist
+louislam/uptime-kuma:2
